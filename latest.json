@@ -1,7 +1,7 @@
 {
-  "version": "3.9.1",
+  "version": "3.10.0",
   "file": "PopGIF-Installation.exe",
-  "size": 77901790,
-  "sha256": "6c686009fe56fd68b1945792567b8ac9b520eb428372b97847e61ddbeb5029be",
-  "notes": "Aperçu avant envoi avec texte, éditeur, GIFs déplaçables, Renvoyer, volume, file d attente, photo collée au contenu."
+  "size": 77898953,
+  "sha256": "1a0dd0c19b1f6733d888ccb970a07bf9aaf72330e28cb5fb13a7f1de860bea2f",
+  "notes": "Nouvel éditeur plus clair, découpe des vidéos, durée d affichage des GIFs, retour à la ligne automatique des textes."
 }
