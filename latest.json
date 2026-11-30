@@ -1,7 +1,7 @@
 {
-  "version": "3.11.3",
+  "version": "3.11.4",
   "file": "PopGIF-Installation.exe",
-  "size": 77957057,
-  "sha256": "eec26ae625b773f96e4a5771cb57347423dbe767e3cc5eb24dd5edbe3b879d74",
-  "notes": "Les images ajoutees par-dessus se deplacent maintenant a la souris, comme les textes."
+  "size": 77954252,
+  "sha256": "bea8cced65c0b3cad35c7a122fb86a4d922e4c8cf0768eacc023bf9fd7f60031",
+  "notes": "Nouveaux formats acceptes : MOV, AVI, WEBP, WAV, JFIF (en plus de GIF, PNG, JPG, MP4, MP3)."
 }
