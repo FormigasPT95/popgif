@@ -1,7 +1,7 @@
 {
-  "version": "3.11.2",
+  "version": "3.11.3",
   "file": "PopGIF-Installation.exe",
-  "size": 77909877,
-  "sha256": "ad190e485faff3594e713c63d0b9497bdaa5e9b44560d9416aa9eae1690214d3",
-  "notes": "Deplacement des textes repare, moins de doublons, choix de la taille du meme chez les autres, glisser un fichier ne declenche plus d envoi."
+  "size": 77957057,
+  "sha256": "eec26ae625b773f96e4a5771cb57347423dbe767e3cc5eb24dd5edbe3b879d74",
+  "notes": "Les images ajoutees par-dessus se deplacent maintenant a la souris, comme les textes."
 }
