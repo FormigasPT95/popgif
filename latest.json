@@ -1,7 +1,7 @@
 {
-  "version": "3.8.0",
+  "version": "3.9.0",
   "file": "PopGIF-Installation.exe",
-  "size": 77890276,
-  "sha256": "41b8156bb4d6464978467f326dbd787358f8a958a99806917336bad4b1648ac1",
-  "notes": "Nouveau : banque de memes partagée par salon (onglet Banque du salon)."
+  "size": 77887043,
+  "sha256": "8a015730593b369fe122c54237d35e9c580f3e852efd320cd0a60a2367baa690",
+  "notes": "Aperçu avant l'envoi avec texte, éditeur (textes + images), GIFs déplaçables, bouton Renvoyer, volume réglable, file d'attente, photo de profil collée au contenu."
 }
