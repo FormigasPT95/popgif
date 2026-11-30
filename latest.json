@@ -1,7 +1,7 @@
 {
-  "version": "3.11.1",
+  "version": "3.11.2",
   "file": "PopGIF-Installation.exe",
-  "size": 77907826,
-  "sha256": "0b41a071df60c30c73e774bfd699d7498632c3a19844de01f6c39ef2a56b14f0",
-  "notes": "Le nom et la photo sont maintenant dans une bande au-dessus du meme, sans cacher le contenu."
+  "size": 77909877,
+  "sha256": "ad190e485faff3594e713c63d0b9497bdaa5e9b44560d9416aa9eae1690214d3",
+  "notes": "Deplacement des textes repare, moins de doublons, choix de la taille du meme chez les autres, glisser un fichier ne declenche plus d envoi."
 }
