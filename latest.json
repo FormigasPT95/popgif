@@ -1,7 +1,7 @@
 {
-  "version": "3.10.0",
+  "version": "3.10.1",
   "file": "PopGIF-Installation.exe",
-  "size": 77898953,
-  "sha256": "1a0dd0c19b1f6733d888ccb970a07bf9aaf72330e28cb5fb13a7f1de860bea2f",
-  "notes": "Nouvel éditeur plus clair, découpe des vidéos, durée d affichage des GIFs, retour à la ligne automatique des textes."
+  "size": 77890568,
+  "sha256": "9b9dda970b2ad0a3f5587433ceeca71686525b538e79134949586482e4115497",
+  "notes": "Plus de doublons dans la liste des personnes."
 }
