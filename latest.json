@@ -1,7 +1,7 @@
 {
-  "version": "3.10.1",
+  "version": "3.11.0",
   "file": "PopGIF-Installation.exe",
-  "size": 77890568,
-  "sha256": "9b9dda970b2ad0a3f5587433ceeca71686525b538e79134949586482e4115497",
-  "notes": "Plus de doublons dans la liste des personnes."
+  "size": 77913520,
+  "sha256": "51e33176b594ad78036a9db32ecc435b00f54793c9daf78f0335051b7fbb1eb3",
+  "notes": "Plus de memes en double dans la banque, son et aperçu du passage coupé dans l editeur, option rester allumé avec mot de passe."
 }
