@@ -1,8 +1,8 @@
 {
-  "version": "3.32.0",
+  "version": "3.33.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/3af0519dbeba1de61ae0022d3746e87c721c761a/PopGIF-Installation.exe",
-  "size": 84440430,
-  "sha256": "7ac1add2fdce537bb9f02b50d36abb4bc356d151f0632979b60772b1d306421b",
-  "notes": "Le son d'une video collee s'entend aussi dans l'editeur pendant la composition."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/fa8a2544ee6848d438c03a76cd3e618e4e55cdfe/PopGIF-Installation.exe",
+  "size": 84376677,
+  "sha256": "17009988479fdf2b038cf6f33c030daeb603dda8b10630a78ebb10ea5ed33854",
+  "notes": "Le son d'une video collee qui n'apparait qu'a un moment demarre quand elle apparait et s'arrete quand elle disparait."
 }
