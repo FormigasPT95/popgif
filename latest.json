@@ -1,8 +1,8 @@
 {
-  "version": "3.12.2",
+  "version": "3.12.3",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/8a1007a474e4a6961070433381929eaa09c55185/PopGIF-Installation.exe",
-  "size": 77905036,
-  "sha256": "af4139f7b0e9300d98b14c4cbf8a92a0e996f62934233604ce989cb29c3c57b5",
-  "notes": "Tu peux maintenant couper le son (choisir le passage) comme pour les videos."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/b9e8b230ffb17f3d795f6bc72fcd0dfdbc40983b/PopGIF-Installation.exe",
+  "size": 77905638,
+  "sha256": "7c4e1e4b328650708bba06d184da504a6d4650190de659dc850e920a544f05d3",
+  "notes": "Le son coupe demarre pile au debut du passage choisi (plus de son avant)."
 }
