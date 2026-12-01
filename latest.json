@@ -1,8 +1,8 @@
 {
-  "version": "3.13.0",
+  "version": "3.14.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/4e398209ba991f11a3a67d18d64c62b0dfc5d911/PopGIF-Installation.exe",
-  "size": 77906184,
-  "sha256": "b5a9504536ba4d9812eba53e12363a1c9732bf72e1453c74c14f1a74a3606c76",
-  "notes": "Grosse optimisation : galerie et banque fluides meme avec des milliers d images."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/d2cb3ae96530979b024af92f7346b63f40705b82/PopGIF-Installation.exe",
+  "size": 84447730,
+  "sha256": "aabe6f85397cd9068e21b5c99cf322f269f2de38a122a088da6390b144660165",
+  "notes": "Suivi par points-cles sur les videos, calques qui apparaissent a un moment precis, et bibliotheque de tetes de potes."
 }
