@@ -1,8 +1,8 @@
 {
-  "version": "3.16.0",
+  "version": "3.17.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/669d18901d945c749ac330d5273d53e8f727eaeb/PopGIF-Installation.exe",
-  "size": 84417351,
-  "sha256": "5a81afe15b679e687251e8e03671845fb4f15a246c8f244d3842a7f4caeb5e52",
-  "notes": "Banque du salon encore plus fluide quand on scrolle vite (fini les carres blancs et les saccades)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/5189836cd6f00b78a130846fbae55dfe3f8de295/PopGIF-Installation.exe",
+  "size": 84407711,
+  "sha256": "f09b7fde6b9aa760946589a6482938c12eabd0c6a7ac5d32c7a82d819c7278e1",
+  "notes": "Quand on modifie un meme recu ou de la banque, l'apercu garde le pseudo de celui qui l'a envoye."
 }
