@@ -1,8 +1,8 @@
 {
-  "version": "3.26.0",
+  "version": "3.27.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/d74a3e815383925957f9b2c9dd6e424b3d84b21c/PopGIF-Installation.exe",
-  "size": 84433716,
-  "sha256": "3f6557e23c289e7ffc2647bcde18e9b584a705b7bfc86c7c13d507978028fa9a",
-  "notes": "Banque du salon bien plus rapide : apercus affiches tout de suite (plus d'attente du telechargement complet) et re-ouverture quasi instantanee."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/973cb94d4f13726efcd7e68f1dde3c06caa2777d/PopGIF-Installation.exe",
+  "size": 84400671,
+  "sha256": "295bc26086b1e6c80929b66207c9451b8536f8a0145521ff2acde02095628a82",
+  "notes": "Une video qui n'affiche pas est retentee en la telechargeant en entier sur le PC (recupere les echecs de streaming direct)."
 }
