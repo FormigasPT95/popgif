@@ -1,8 +1,8 @@
 {
-  "version": "3.27.0",
+  "version": "3.28.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/973cb94d4f13726efcd7e68f1dde3c06caa2777d/PopGIF-Installation.exe",
-  "size": 84400671,
-  "sha256": "295bc26086b1e6c80929b66207c9451b8536f8a0145521ff2acde02095628a82",
-  "notes": "Une video qui n'affiche pas est retentee en la telechargeant en entier sur le PC (recupere les echecs de streaming direct)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/73dbe241f7cd9bcaef59fb5d3352a0b4babcc377/PopGIF-Installation.exe",
+  "size": 84391257,
+  "sha256": "4a4f61c400fb9b035d46d5c35212c137e8f632573a9f4186d4a06903fcfb9046",
+  "notes": "Videos envoyees plus fluides : lecture depuis la copie locale si dispo, sinon mise en tampon avant de jouer (fini les saccades de streaming)."
 }
