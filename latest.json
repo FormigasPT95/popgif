@@ -1,8 +1,8 @@
 {
-  "version": "3.15.0",
+  "version": "3.16.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/98d894058d75e6aa9b99d6d6c2d2e635b0514274/PopGIF-Installation.exe",
-  "size": 84418855,
-  "sha256": "f27b53c8095d6f5848c71b33b890bbb6a35c54efcf61da28a1a6656e05692432",
-  "notes": "Bloquer/mettre un pote en sourdine, anti-spam, envoi programme, recherche dans la banque, etiquettes dans la galerie."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/669d18901d945c749ac330d5273d53e8f727eaeb/PopGIF-Installation.exe",
+  "size": 84417351,
+  "sha256": "5a81afe15b679e687251e8e03671845fb4f15a246c8f244d3842a7f4caeb5e52",
+  "notes": "Banque du salon encore plus fluide quand on scrolle vite (fini les carres blancs et les saccades)."
 }
