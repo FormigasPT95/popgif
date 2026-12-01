@@ -1,7 +1,8 @@
 {
-  "version": "3.12.0",
+  "version": "3.12.1",
   "file": "PopGIF-Installation.exe",
-  "size": 77928454,
-  "sha256": "8d0a67e5e15b1f775c862b46ef998f6dd284fde4c8913e906f0c636c8cc660d4",
-  "notes": "Son sur une image, lien colle qui passe par l apercu, note de mise a jour affichee a chaque maj."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/d520ac237c529503018eb92f5e82e2db73f66daf/PopGIF-Installation.exe",
+  "size": 77896762,
+  "sha256": "8339ede9e20e6a8f78e61b6de9c0c24d564a5ba48ea1a1fedc12dba575b652ce",
+  "notes": "Son mp3 sur tout + remplacement du son video, volume regle par l envoyeur, liens YouTube, mises a jour fiables."
 }
