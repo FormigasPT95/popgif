@@ -1,8 +1,8 @@
 {
-  "version": "3.12.1",
+  "version": "3.12.2",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/d520ac237c529503018eb92f5e82e2db73f66daf/PopGIF-Installation.exe",
-  "size": 77896762,
-  "sha256": "8339ede9e20e6a8f78e61b6de9c0c24d564a5ba48ea1a1fedc12dba575b652ce",
-  "notes": "Son mp3 sur tout + remplacement du son video, volume regle par l envoyeur, liens YouTube, mises a jour fiables."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/8a1007a474e4a6961070433381929eaa09c55185/PopGIF-Installation.exe",
+  "size": 77905036,
+  "sha256": "af4139f7b0e9300d98b14c4cbf8a92a0e996f62934233604ce989cb29c3c57b5",
+  "notes": "Tu peux maintenant couper le son (choisir le passage) comme pour les videos."
 }
