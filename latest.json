@@ -1,8 +1,8 @@
 {
-  "version": "3.23.0",
+  "version": "3.24.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/439da96b7a2e8da4df350d32b90db847d8629483/PopGIF-Installation.exe",
-  "size": 84509034,
-  "sha256": "4c3323719ba44fe1de1151b5c858ddcefe896abe0f82649abb278dbc91671599",
-  "notes": "Les apercus deja charges restent en place au scroll (plus de rechargement), repli pour les liens morts."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/899402e612e076ec0ea33108e35a8a7eff771153/PopGIF-Installation.exe",
+  "size": 84381149,
+  "sha256": "f4d15f6b4217db4dd2a104ac5170ca5922ff5a47ce8edf355030c81b9f8296e1",
+  "notes": "Le suivi gere aussi la taille (grand puis petit), et la taille reste reglable en pause pour preparer le point suivant."
 }
