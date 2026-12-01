@@ -1,7 +1,7 @@
 {
-  "version": "3.11.4",
+  "version": "3.12.0",
   "file": "PopGIF-Installation.exe",
-  "size": 77954252,
-  "sha256": "bea8cced65c0b3cad35c7a122fb86a4d922e4c8cf0768eacc023bf9fd7f60031",
-  "notes": "Nouveaux formats acceptes : MOV, AVI, WEBP, WAV, JFIF (en plus de GIF, PNG, JPG, MP4, MP3)."
+  "size": 77932846,
+  "sha256": "1cb69a306221788ebfa87909ed16af3cf800345613bf90fcc415eca4941ca947",
+  "notes": "On peut coller un son sur une image, un lien passe maintenant par l apercu, et les liens bloques sont repares automatiquement."
 }
