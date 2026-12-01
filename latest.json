@@ -1,8 +1,8 @@
 {
-  "version": "3.19.0",
+  "version": "3.20.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/6ba81b9ce900173e14d06e80da8a5710810f902d/PopGIF-Installation.exe",
-  "size": 84435409,
-  "sha256": "39d5bc3b4cfda642bd233abafe0015ead192cccf97a98555513512e85630eb15",
-  "notes": "Banque du salon beaucoup plus rapide (vignettes gardees sur le PC) et images agrandissables jusqu a 300%."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/5c9e75e7ef8739afdfcd3bc6fc448064d4271fd6/PopGIF-Installation.exe",
+  "size": 84359830,
+  "sha256": "ed1d06244a2fe081b5013573838e706d66d7278e3ea69423254b848a87181158",
+  "notes": "Apercus de la banque retablis, chargement plus fluide, et images posees agrandissables a 300%."
 }
