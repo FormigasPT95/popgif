@@ -1,8 +1,8 @@
 {
-  "version": "3.31.0",
+  "version": "3.32.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/16b995e97fc552ca7ee1a1adbd093ec32c664879/PopGIF-Installation.exe",
-  "size": 84409995,
-  "sha256": "3c28859a5934e41b02fa412dc3d7c3d1ca8c58d13dbc26cc565f987a1cbf8527",
-  "notes": "Une video collee sur une autre video garde son son par defaut (avant muette)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/3af0519dbeba1de61ae0022d3746e87c721c761a/PopGIF-Installation.exe",
+  "size": 84440430,
+  "sha256": "7ac1add2fdce537bb9f02b50d36abb4bc356d151f0632979b60772b1d306421b",
+  "notes": "Le son d'une video collee s'entend aussi dans l'editeur pendant la composition."
 }
