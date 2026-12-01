@@ -1,8 +1,8 @@
 {
-  "version": "3.22.0",
+  "version": "3.23.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/5e45425541a3722152d51637441944abee8e2603/PopGIF-Installation.exe",
-  "size": 84395798,
-  "sha256": "30389b334ecc6fdc6878b840fbeb5a4b91ebab285954f06e1a3204baec4d085c",
-  "notes": "Les apercus s'affichent tout seuls sans passer la souris dessus (galerie et banque, images et videos)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/439da96b7a2e8da4df350d32b90db847d8629483/PopGIF-Installation.exe",
+  "size": 84509034,
+  "sha256": "4c3323719ba44fe1de1151b5c858ddcefe896abe0f82649abb278dbc91671599",
+  "notes": "Les apercus deja charges restent en place au scroll (plus de rechargement), repli pour les liens morts."
 }
