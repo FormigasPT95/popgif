@@ -1,8 +1,8 @@
 {
-  "version": "3.30.0",
+  "version": "3.31.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/77f2d8b91246513649cda6bc7433134d04f99d57/PopGIF-Installation.exe",
-  "size": 84410886,
-  "sha256": "eb2a3aef24d5fa1321822ec7416537a8b7d51fe1b699a832072c526ba7a63a02",
-  "notes": "Mettre une video par-dessus un meme (avec option son), et utiliser l'audio d'une video pour le son."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/16b995e97fc552ca7ee1a1adbd093ec32c664879/PopGIF-Installation.exe",
+  "size": 84409995,
+  "sha256": "3c28859a5934e41b02fa412dc3d7c3d1ca8c58d13dbc26cc565f987a1cbf8527",
+  "notes": "Une video collee sur une autre video garde son son par defaut (avant muette)."
 }
