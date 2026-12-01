@@ -1,8 +1,8 @@
 {
-  "version": "3.12.7",
+  "version": "3.13.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/c82f1cca8cb860e3db51b0a69b2634b1a8438988/PopGIF-Installation.exe",
-  "size": 77918070,
-  "sha256": "7c52c9744163471260d359c6985a62caf6b851a8bad98199f22fa9f2484b67e1",
-  "notes": "Importe un dossier entier et toutes ses images arrivent dans ta galerie."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/4e398209ba991f11a3a67d18d64c62b0dfc5d911/PopGIF-Installation.exe",
+  "size": 77906184,
+  "sha256": "b5a9504536ba4d9812eba53e12363a1c9732bf72e1453c74c14f1a74a3606c76",
+  "notes": "Grosse optimisation : galerie et banque fluides meme avec des milliers d images."
 }
