@@ -1,8 +1,8 @@
 {
-  "version": "3.12.6",
+  "version": "3.12.7",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/16bb30692303bcafcb706c21e6e9f07a09d32d7c/PopGIF-Installation.exe",
-  "size": 77925103,
-  "sha256": "51f9b49698a7921bf2a33e7a20929e9ad7aae9f6dc4e4c8ad5991d0b53330898",
-  "notes": "Clique sur le nom d un fichier de la galerie pour le changer directement."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/c82f1cca8cb860e3db51b0a69b2634b1a8438988/PopGIF-Installation.exe",
+  "size": 77918070,
+  "sha256": "7c52c9744163471260d359c6985a62caf6b851a8bad98199f22fa9f2484b67e1",
+  "notes": "Importe un dossier entier et toutes ses images arrivent dans ta galerie."
 }
