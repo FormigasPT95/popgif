@@ -1,8 +1,8 @@
 {
-  "version": "3.25.0",
+  "version": "3.26.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/9033299ab2ed1e7a8203c57642229e84f4e024e2/PopGIF-Installation.exe",
-  "size": 84403653,
-  "sha256": "051092b8c8ada9dcc5f70692bde8c0dea05ca6399d67dd0708ecfdfd5087e3fb",
-  "notes": "Cache local des memes (chargement instantane la 2e fois, survit aux liens morts) et hebergement quasi-permanent pour les nouveaux envois."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/d74a3e815383925957f9b2c9dd6e424b3d84b21c/PopGIF-Installation.exe",
+  "size": 84433716,
+  "sha256": "3f6557e23c289e7ffc2647bcde18e9b584a705b7bfc86c7c13d507978028fa9a",
+  "notes": "Banque du salon bien plus rapide : apercus affiches tout de suite (plus d'attente du telechargement complet) et re-ouverture quasi instantanee."
 }
