@@ -1,8 +1,8 @@
 {
-  "version": "3.12.3",
+  "version": "3.12.4",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/b9e8b230ffb17f3d795f6bc72fcd0dfdbc40983b/PopGIF-Installation.exe",
-  "size": 77905638,
-  "sha256": "7c4e1e4b328650708bba06d184da504a6d4650190de659dc850e920a544f05d3",
-  "notes": "Le son coupe demarre pile au debut du passage choisi (plus de son avant)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/c185a2b8f2a147157f07baf569e8dcfeaeb5cc1b/PopGIF-Installation.exe",
+  "size": 77906612,
+  "sha256": "b162a34b83870d61a0e86877ae148253efde250d80ae764dfa54256819f4cde2",
+  "notes": "La liste des potes ne bouge plus et n a plus de doublons. Liens TikTok ajoutes, YouTube ameliore."
 }
