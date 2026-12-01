@@ -1,7 +1,7 @@
 {
   "version": "3.12.0",
   "file": "PopGIF-Installation.exe",
-  "size": 77932846,
-  "sha256": "1cb69a306221788ebfa87909ed16af3cf800345613bf90fcc415eca4941ca947",
-  "notes": "On peut coller un son sur une image, un lien passe maintenant par l apercu, et les liens bloques sont repares automatiquement."
+  "size": 77928454,
+  "sha256": "8d0a67e5e15b1f775c862b46ef998f6dd284fde4c8913e906f0c636c8cc660d4",
+  "notes": "Son sur une image, lien colle qui passe par l apercu, note de mise a jour affichee a chaque maj."
 }
