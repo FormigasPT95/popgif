@@ -1,8 +1,8 @@
 {
-  "version": "3.18.0",
+  "version": "3.19.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/ab96af6f7a3a7b00ad2de3ae53a3b541d81c8359/PopGIF-Installation.exe",
-  "size": 84370330,
-  "sha256": "1c2c1bf0abec903ad5e0cd829b54d76ebda0c23e514010d71d277d4413b2f9db",
-  "notes": "La pastille modifie ne recouvre plus le pseudo de l'expediteur sur les tuiles de la banque."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/6ba81b9ce900173e14d06e80da8a5710810f902d/PopGIF-Installation.exe",
+  "size": 84435409,
+  "sha256": "39d5bc3b4cfda642bd233abafe0015ead192cccf97a98555513512e85630eb15",
+  "notes": "Banque du salon beaucoup plus rapide (vignettes gardees sur le PC) et images agrandissables jusqu a 300%."
 }
