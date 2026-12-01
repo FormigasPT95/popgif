@@ -1,8 +1,8 @@
 {
-  "version": "3.28.0",
+  "version": "3.29.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/73dbe241f7cd9bcaef59fb5d3352a0b4babcc377/PopGIF-Installation.exe",
-  "size": 84391257,
-  "sha256": "4a4f61c400fb9b035d46d5c35212c137e8f632573a9f4186d4a06903fcfb9046",
-  "notes": "Videos envoyees plus fluides : lecture depuis la copie locale si dispo, sinon mise en tampon avant de jouer (fini les saccades de streaming)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/ee42fb7089a1ccd1467f6470b500e9160cae907b/PopGIF-Installation.exe",
+  "size": 84440646,
+  "sha256": "a30512a8b50e942fdd8ab8ea6d59c3cc40a603678d8917ca932be6051a36fe1a",
+  "notes": "Coller une image (Ctrl+V), et les photos/videos envoyees s'affichent d'un coup chez les potes au lieu de petit a petit."
 }
