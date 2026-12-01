@@ -1,8 +1,8 @@
 {
-  "version": "3.17.0",
+  "version": "3.18.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/5189836cd6f00b78a130846fbae55dfe3f8de295/PopGIF-Installation.exe",
-  "size": 84407711,
-  "sha256": "f09b7fde6b9aa760946589a6482938c12eabd0c6a7ac5d32c7a82d819c7278e1",
-  "notes": "Quand on modifie un meme recu ou de la banque, l'apercu garde le pseudo de celui qui l'a envoye."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/ab96af6f7a3a7b00ad2de3ae53a3b541d81c8359/PopGIF-Installation.exe",
+  "size": 84370330,
+  "sha256": "1c2c1bf0abec903ad5e0cd829b54d76ebda0c23e514010d71d277d4413b2f9db",
+  "notes": "La pastille modifie ne recouvre plus le pseudo de l'expediteur sur les tuiles de la banque."
 }
