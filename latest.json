@@ -1,8 +1,8 @@
 {
-  "version": "3.24.0",
+  "version": "3.25.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/899402e612e076ec0ea33108e35a8a7eff771153/PopGIF-Installation.exe",
-  "size": 84381149,
-  "sha256": "f4d15f6b4217db4dd2a104ac5170ca5922ff5a47ce8edf355030c81b9f8296e1",
-  "notes": "Le suivi gere aussi la taille (grand puis petit), et la taille reste reglable en pause pour preparer le point suivant."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/9033299ab2ed1e7a8203c57642229e84f4e024e2/PopGIF-Installation.exe",
+  "size": 84403653,
+  "sha256": "051092b8c8ada9dcc5f70692bde8c0dea05ca6399d67dd0708ecfdfd5087e3fb",
+  "notes": "Cache local des memes (chargement instantane la 2e fois, survit aux liens morts) et hebergement quasi-permanent pour les nouveaux envois."
 }
