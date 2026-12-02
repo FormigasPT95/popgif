@@ -1,8 +1,8 @@
 {
-  "version": "3.37.0",
+  "version": "3.38.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/82b903846d9db58d8fe177155f59c5342c0fd4df/PopGIF-Installation.exe",
-  "size": 84398025,
-  "sha256": "71d5213cefa290d4ebcb3e5f51c4d741bcd7d3e0e85f0b7dcffccda9e7f6fd9a",
-  "notes": "Correction importante : une video qui n arrivait pas a se lancer bloquait tout, y compris la file d attente. Regle. Et les videos jusqu a 30 Mo sont gardees sur le PC (lancement instantane)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/56374376e47d0e50984664e2a1e2a7a977796208/PopGIF-Installation.exe",
+  "size": 84426724,
+  "sha256": "ff512f18996e1654860ee9d86c55e9631ef6f785ea1b1ba5a3d18ae7f7c2d866",
+  "notes": "Les videos envoyees sont reparees automatiquement pour demarrer tout de suite chez tes potes. Une video qui ne se lance pas ne bloque plus la file d attente. Videos jusqu a 30 Mo gardees sur le PC."
 }
