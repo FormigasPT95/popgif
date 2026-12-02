@@ -1,8 +1,8 @@
 {
-  "version": "3.35.0",
+  "version": "3.36.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/374cb5365e99d339fd175cb37319d2f5542fbc30/PopGIF-Installation.exe",
-  "size": 84390760,
-  "sha256": "ce3abfb0f8e52e5850ddde0407bf6ecda37ea4568579a92bd05d58724158894d",
-  "notes": "Choisir sur quel ecran les memes apparaissent (Reglages), avec un bouton pour re-detecter les ecrans."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/f54c66f37453faa569509d6d50fda3ac4f058dd8/PopGIF-Installation.exe",
+  "size": 84376580,
+  "sha256": "f82e35365beeba1d46d2fe13ea63e4cb8a330fe31cdba7dcc41a7e40053a293c",
+  "notes": "La bibliotheque de tetes de potes est partagee dans le salon : une tete ajoutee apparait chez tout le monde."
 }
