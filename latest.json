@@ -1,8 +1,8 @@
 {
-  "version": "3.38.0",
+  "version": "3.39.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/56374376e47d0e50984664e2a1e2a7a977796208/PopGIF-Installation.exe",
-  "size": 84426724,
-  "sha256": "ff512f18996e1654860ee9d86c55e9631ef6f785ea1b1ba5a3d18ae7f7c2d866",
-  "notes": "Les videos envoyees sont reparees automatiquement pour demarrer tout de suite chez tes potes. Une video qui ne se lance pas ne bloque plus la file d attente. Videos jusqu a 30 Mo gardees sur le PC."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/435bc55c7067675955c615c965a2188cf2b46ee4/PopGIF-Installation.exe",
+  "size": 84421790,
+  "sha256": "cfe795fb776a60feb714ad6ce74f06a409367802597de3397aa6b58b046d87a2",
+  "notes": "Quand un site de stockage tombe en panne (ex. catbox), PopGIF le saute et verifie que le lien marche avant d envoyer. Les memes de ta galerie au lien mort sont renvoyes automatiquement depuis ton PC."
 }
