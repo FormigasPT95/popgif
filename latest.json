@@ -1,8 +1,8 @@
 {
-  "version": "3.40.0",
+  "version": "3.41.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/4456cca9ffd648664e340be968318aa5834b9a7e/PopGIF-Installation.exe",
-  "size": 84398786,
-  "sha256": "2640022cc258ea01c28c372048791eff760d594d72e8bbe3a3db49e64d9d67f5",
-  "notes": "Videos et photos de nouveau visibles chez les potes : catbox est en panne et les sites de secours donnaient une page web au lieu de la video. PopGIF utilise maintenant le bon lien direct."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/f4ee15cc8da31189b4710b94b0ba1e9140a2ceb9/PopGIF-Installation.exe",
+  "size": 84397681,
+  "sha256": "02ffb58721167a3bbff231c9b6631191391a0c91741311b8f6608d3a089b8231",
+  "notes": "Nouveau bouton Reglages > Tester les hebergeurs. Les fichiers sont envoyes avec leur vrai type (video, image...)."
 }
