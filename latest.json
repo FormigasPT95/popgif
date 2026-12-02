@@ -1,8 +1,8 @@
 {
-  "version": "3.39.0",
+  "version": "3.40.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/435bc55c7067675955c615c965a2188cf2b46ee4/PopGIF-Installation.exe",
-  "size": 84421790,
-  "sha256": "cfe795fb776a60feb714ad6ce74f06a409367802597de3397aa6b58b046d87a2",
-  "notes": "Quand un site de stockage tombe en panne (ex. catbox), PopGIF le saute et verifie que le lien marche avant d envoyer. Les memes de ta galerie au lien mort sont renvoyes automatiquement depuis ton PC."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/4456cca9ffd648664e340be968318aa5834b9a7e/PopGIF-Installation.exe",
+  "size": 84398786,
+  "sha256": "2640022cc258ea01c28c372048791eff760d594d72e8bbe3a3db49e64d9d67f5",
+  "notes": "Videos et photos de nouveau visibles chez les potes : catbox est en panne et les sites de secours donnaient une page web au lieu de la video. PopGIF utilise maintenant le bon lien direct."
 }
