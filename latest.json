@@ -1,8 +1,8 @@
 {
-  "version": "3.42.0",
+  "version": "3.43.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/7dea6bc67c7909538a71e255aee5dd86a68ce9b9/PopGIF-Installation.exe",
-  "size": 84410447,
-  "sha256": "e49c1254f2284089f0434f778d41665933e77712e3d8942a527b5e0e0df39f75",
-  "notes": "Trouve : catbox donnait des liens vers des fichiers vides. PopGIF verifie maintenant le fichier en ligne octet par octet et passe au site suivant si besoin."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/becff4a8b0e0858fc01c79d28890c331a3f6c900/PopGIF-Installation.exe",
+  "size": 84434347,
+  "sha256": "d176f83cc0892e2137d38b9c88e626c6f20afad0442fb4f9dc5e9c263c049329",
+  "notes": "Avant d envoyer, PopGIF verifie que la video ou photo se lit vraiment. Fichier vide ou page web = site suivant. 3 nouveaux sites de secours."
 }
