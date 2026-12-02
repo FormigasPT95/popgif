@@ -1,8 +1,8 @@
 {
-  "version": "3.41.0",
+  "version": "3.42.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/f4ee15cc8da31189b4710b94b0ba1e9140a2ceb9/PopGIF-Installation.exe",
-  "size": 84397681,
-  "sha256": "02ffb58721167a3bbff231c9b6631191391a0c91741311b8f6608d3a089b8231",
-  "notes": "Nouveau bouton Reglages > Tester les hebergeurs. Les fichiers sont envoyes avec leur vrai type (video, image...)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/7dea6bc67c7909538a71e255aee5dd86a68ce9b9/PopGIF-Installation.exe",
+  "size": 84410447,
+  "sha256": "e49c1254f2284089f0434f778d41665933e77712e3d8942a527b5e0e0df39f75",
+  "notes": "Trouve : catbox donnait des liens vers des fichiers vides. PopGIF verifie maintenant le fichier en ligne octet par octet et passe au site suivant si besoin."
 }
