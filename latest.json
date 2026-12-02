@@ -1,8 +1,8 @@
 {
-  "version": "3.34.0",
+  "version": "3.35.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/fad3f029b1871d38815ecc25dea6b980a5215b18/PopGIF-Installation.exe",
-  "size": 84492993,
-  "sha256": "766a18f51054a536d63588dbe03c88c6829448cfef69c4172d2d3c26531e5083",
-  "notes": "Une molette pour mettre une image ou une video a n'importe quel angle, garde partout (meme sur un calque qui n'apparait qu'a un moment)."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/374cb5365e99d339fd175cb37319d2f5542fbc30/PopGIF-Installation.exe",
+  "size": 84390760,
+  "sha256": "ce3abfb0f8e52e5850ddde0407bf6ecda37ea4568579a92bd05d58724158894d",
+  "notes": "Choisir sur quel ecran les memes apparaissent (Reglages), avec un bouton pour re-detecter les ecrans."
 }
