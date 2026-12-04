@@ -1,8 +1,8 @@
 {
-  "version": "3.44.0",
+  "version": "3.45.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/5338bb2e7d7b68714dcaf51b157626dfd7611e38/PopGIF-Installation.exe",
-  "size": 84426214,
-  "sha256": "cb2003e211160e505a875b827a112eace41f69ca0d9bd35d7aecdf1cf27a81ec",
-  "notes": "Fini les videos qui rament chez les potes : le meme est telecharge en entier avant de s afficher. Envoi sur x0.at (rapide) en premier."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/556d2ef8ba924c5b29086ffab127d96628f7cdaf/PopGIF-Installation.exe",
+  "size": 84429145,
+  "sha256": "8352319a95d775f978e924be9bba0510a9facd35b6849b4cbf3487ed5cd2c934",
+  "notes": "PopGIF beaucoup plus leger : apercus video figes dans la banque (plus de dizaines de lecteurs video ouverts), animations en pause quand la fenetre n est pas active."
 }
