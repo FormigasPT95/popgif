@@ -1,8 +1,8 @@
 {
-  "version": "3.45.0",
+  "version": "3.46.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/556d2ef8ba924c5b29086ffab127d96628f7cdaf/PopGIF-Installation.exe",
-  "size": 84429145,
-  "sha256": "8352319a95d775f978e924be9bba0510a9facd35b6849b4cbf3487ed5cd2c934",
-  "notes": "PopGIF beaucoup plus leger : apercus video figes dans la banque (plus de dizaines de lecteurs video ouverts), animations en pause quand la fenetre n est pas active."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/feb4c81a7418c7bc08236181a75c580fa5d4f01b/PopGIF-Installation.exe",
+  "size": 84380743,
+  "sha256": "8e8d4dc2f941ba96c0e00ff11b7bceb0904e87bf414ad5aca9800dd228efc593",
+  "notes": "Les outils de modification (texte/images par-dessus, tetes de potes, suivi, rotation, couper, son) sont optionnels : case a cocher dans les Reglages."
 }
