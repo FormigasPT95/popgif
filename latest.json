@@ -1,8 +1,8 @@
 {
-  "version": "3.47.0",
+  "version": "3.48.0",
   "file": "PopGIF-Installation.exe",
-  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/ca7c38ecac67977f7db0b279928229f4928e4762/PopGIF-Installation.exe",
-  "size": 84408117,
-  "sha256": "1802ef57ec907607a6ad7a4deb2f303592a305ba8117ae9524edb8e46beb5ed7",
-  "notes": "PopGIF separe en deux : l appli de base, et PopGIF Maker (outils de modification) a installer a part depuis les Reglages."
+  "url": "https://raw.githubusercontent.com/FormigasPT95/popgif/77bed4442347088a210ce9ac865cbec9ce4aa6df/PopGIF-Installation.exe",
+  "size": 84442156,
+  "sha256": "297b3b39f3bc3f76603d753530a7ba117600e6f43d63574328e2fa0a1c9c7dfb",
+  "notes": "Moins de ralentissement en jeu : la fenetre PopGIF cachee derriere un jeu n est plus redessinee en continu."
 }
